@@ -1,9 +1,318 @@
 {
   "kind": "kati-approved-static-briefs-v1",
-  "builtAtUtc": "2026-11-29T20:50:00.673Z",
+  "builtAtUtc": "2026-11-30T20:46:59.472Z",
   "documents": [
     {
       "role": "current",
+      "sha256": "126b9ec545d68d101e1f68eb6b461e76ff7914d82dce61a4cfb155a449ba5865",
+      "manuscript": {
+        "kind": "kati-brief-manuscript-v1",
+        "contentKind": "real",
+        "status": "approved",
+        "revision": 1,
+        "approval": {
+          "approvedAtUtc": "2026-11-30T20:46:59.459Z",
+          "reference": "Editorial review under owner-authorized daily publication workflow"
+        },
+        "evidence": [
+          {
+            "subjectId": "material:gold-monday-reversal",
+            "sourceUrl": "https://www.kitco.com/charts/gold",
+            "retrievedAtUtc": "2026-11-30T20:45:31.302Z",
+            "verification": "reviewed",
+            "note": "時点付きの現物Bidと日中レンジを確認。"
+          },
+          {
+            "subjectId": "material:usd-fed-jobs",
+            "sourceUrl": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
+            "retrievedAtUtc": "2026-11-30T20:45:23.755Z",
+            "verification": "reviewed",
+            "note": "ロイター本文のドル動向と米会合への市場見通しを確認。"
+          },
+          {
+            "subjectId": "material:ueda-nagoya",
+            "sourceUrl": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+            "retrievedAtUtc": "2026-11-30T20:45:37.825Z",
+            "verification": "reviewed",
+            "note": "日銀講演本文で現行水準と次回会合への言及を確認。"
+          },
+          {
+            "subjectId": "material:china-pmi-nov",
+            "sourceUrl": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+            "retrievedAtUtc": "2026-11-30T20:45:02.901Z",
+            "verification": "reviewed",
+            "note": "公表表の前月と当月、生産、新規受注を確認。"
+          },
+          {
+            "subjectId": "material:wti-monday",
+            "sourceUrl": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
+            "retrievedAtUtc": "2026-11-30T20:44:48.238Z",
+            "verification": "reviewed",
+            "note": "ロイター本文で米30日の先物清算値と前営業日差を確認。"
+          },
+          {
+            "subjectId": "indicator:0",
+            "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+            "retrievedAtUtc": "2026-11-30T20:45:13.127Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:1",
+            "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "retrievedAtUtc": "2026-11-30T20:45:02.901Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:2",
+            "sourceUrl": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86%2C000-Jobs-in-October",
+            "retrievedAtUtc": "2026-11-30T20:45:23.755Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:3",
+            "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+            "retrievedAtUtc": "2026-11-30T20:45:13.127Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:4",
+            "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "retrievedAtUtc": "2026-11-30T20:45:02.901Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:5",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "retrievedAtUtc": "2026-11-30T20:45:37.825Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "price:XAUUSD",
+            "sourceUrl": "https://www.kitco.com/charts/gold",
+            "retrievedAtUtc": "2026-11-30T20:45:31.302Z",
+            "verification": "reviewed",
+            "note": "時点付きの現物Bid。終値ではない。"
+          },
+          {
+            "subjectId": "price:USDJPY",
+            "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261130.pdf",
+            "retrievedAtUtc": "2026-11-30T20:45:37.825Z",
+            "verification": "reviewed",
+            "note": "日銀17時の159.62〜159.63円を確認。掲載値はその中間。"
+          }
+        ],
+        "record": {
+          "id": "kati-daily-2026-12-01-r1",
+          "dateJst": "2026-12-01",
+          "generatedAtUtc": "2026-11-30T20:46:59.459Z",
+          "period": {
+            "startUtc": "2026-11-30T00:00:00.000Z",
+            "endUtc": "2026-11-30T20:45:37.825Z"
+          },
+          "conclusion": [
+            "金は週明けに3,700ドル台をつけたあと反落し、ドル高と米利上げ観測が上値を抑える一方、原油安が米金利上昇を和らげれば下支えになり得ます。",
+            "次の焦点は日本時間あす午前0時に重なる米ISM製造業とJOLTS、そして金曜の米雇用統計で、発表後のドルと米金利が同じ方向に動くかが鍵です。"
+          ],
+          "materials": [
+            {
+              "id": "gold-monday-reversal",
+              "title": "金は一時3,703.70ドル、その後3,627.10ドルに反落",
+              "fact": "米11月30日のKitco現物金は一時3,703.70ドル。日本時間12月1日05:42の買値は3,627.10ドル（0.71％安）で、同時点までの安値は3,607.70ドルでした。",
+              "outlook": "【見方】週明けの上げを維持できず、ドル高や米金利の上昇が重なれば金の戻りは鈍りやすいです。米指標が弱く、ドルと米金利がそろって下がれば下支えになり得ます。",
+              "sourceName": "Kitco Metals",
+              "sourceUrl": "https://www.kitco.com/charts/gold",
+              "retrievedAtUtc": "2026-11-30T20:45:31.302Z",
+              "publishedAtUtc": null,
+              "publishedDate": null
+            },
+            {
+              "id": "usd-fed-jobs",
+              "title": "ドル高と米利上げ観測が金の重荷",
+              "fact": "ロイターは米11月30日、ドルが約20カ月ぶりの高値圏に近づき、市場では翌週の米利上げが強く見込まれていると報じました。",
+              "outlook": "【見方】ドル高は米国外の買い手にとって金を割高にし、米金利の上昇は利息のつかない金を持つ負担を増やします。米雇用が予想より強ければ逆風が続きやすく、弱ければ利上げ見通しとドルの反応が焦点です。",
+              "sourceName": "Reuters",
+              "sourceUrl": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
+              "retrievedAtUtc": "2026-11-30T20:45:23.755Z",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-11-30"
+            },
+            {
+              "id": "ueda-nagoya",
+              "title": "植田総裁、物価の上振れにも注意。次回はデータで判断",
+              "fact": "日銀の植田総裁は11月30日の名古屋講演で、政策金利は1.25％程度と説明し、基調的な物価上昇率が2％を上回るリスクにも注意が必要だと述べました。次回を含む各会合で経済・物価・金融情勢を見て判断する方針で、12月の利上げを決めたわけではありません。",
+              "outlook": "【見方】日銀の利上げ観測が強まれば円高要因ですが、米金利が上がれば相殺され得ます。円だけが上昇する場合、ドル建て金への影響とは別に、円建ての金には換算上の下押しがかかります。",
+              "sourceName": "日本銀行",
+              "sourceUrl": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+              "retrievedAtUtc": "2026-11-30T20:45:37.825Z",
+              "publishedAtUtc": "2026-11-30T01:05:00.000Z",
+              "publishedDate": null
+            },
+            {
+              "id": "china-pmi-nov",
+              "title": "中国製造業PMIは49.4、生産改善も新規受注は横ばい",
+              "fact": "11月30日公表の中国11月製造業PMIは49.3から49.4へ上昇しましたが、節目の50を下回りました。生産は49.8から50.5へ上昇、新規受注は49.4で横ばいでした。",
+              "outlook": "【見方】生産の改善に受注が追いつかず、この数字だけで中国の金需要が持ち直したとは言えません。短期の金には、米指標を受けたドルと米金利の動きのほうが直接的です。",
+              "sourceName": "中国国家統計局",
+              "sourceUrl": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+              "retrievedAtUtc": "2026-11-30T20:45:02.901Z",
+              "publishedAtUtc": "2026-11-30T01:30:00.000Z",
+              "publishedDate": null
+            },
+            {
+              "id": "wti-monday",
+              "title": "WTI先物は82.40ドルで清算、前営業日比0.82％安",
+              "fact": "ロイターによると、米11月30日のWTI原油先物は1バレル82.40ドルで清算され、前営業日から0.68ドル下落しました。中東の輸送リスクが残る一方、同地域の産油国は原油輸出を続けています。",
+              "outlook": "【見方】原油安が続き、米インフレと金利への上昇圧力を和らげれば金の支えになり得ます。反対に輸送障害で原油が急騰すれば、金には安全資産需要と金利上昇という逆向きの力がかかります。",
+              "sourceName": "Reuters",
+              "sourceUrl": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
+              "retrievedAtUtc": "2026-11-30T20:44:48.238Z",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-11-30"
+            }
+          ],
+          "indicators": [
+            {
+              "name": "米11月ISM製造業PMI（12/2 00:00 JST）",
+              "scheduledAtUtc": "2026-12-01T15:00:00.000Z",
+              "unit": "指数",
+              "sourceName": "ISM",
+              "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+              "retrievedAtUtc": "2026-11-30T20:45:13.127Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "米10月JOLTS求人件数（12/2 00:00 JST）",
+              "scheduledAtUtc": "2026-12-01T15:00:00.000Z",
+              "unit": "件",
+              "sourceName": "米労働統計局",
+              "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+              "retrievedAtUtc": "2026-11-30T20:45:02.901Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "米11月ADP民間雇用（12/2 22:15 JST）",
+              "scheduledAtUtc": "2026-12-02T13:15:00.000Z",
+              "unit": "人",
+              "sourceName": "ADP Research",
+              "sourceUrl": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86%2C000-Jobs-in-October",
+              "retrievedAtUtc": "2026-11-30T20:45:23.755Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "米11月ISMサービス業PMI（12/4 00:00 JST）",
+              "scheduledAtUtc": "2026-12-03T15:00:00.000Z",
+              "unit": "指数",
+              "sourceName": "ISM",
+              "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+              "retrievedAtUtc": "2026-11-30T20:45:13.127Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "米11月雇用統計（12/4 22:30 JST）",
+              "scheduledAtUtc": "2026-12-04T13:30:00.000Z",
+              "unit": "人",
+              "sourceName": "米労働統計局",
+              "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+              "retrievedAtUtc": "2026-11-30T20:45:02.901Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "米FOMC政策発表（12/10 04:00 JST）",
+              "scheduledAtUtc": "2026-12-09T19:00:00.000Z",
+              "unit": "政策発表",
+              "sourceName": "米連邦準備制度理事会",
+              "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+              "retrievedAtUtc": "2026-11-30T20:45:37.825Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            }
+          ],
+          "prices": [
+            {
+              "id": "XAUUSD",
+              "label": "金現物（Kitco Bid、時点値）",
+              "unit": "USD/トロイオンス",
+              "value": 3627.1,
+              "status": "delayed",
+              "observedAtUtc": "2026-11-30T20:42:00.000Z",
+              "retrievedAtUtc": "2026-11-30T20:45:31.302Z",
+              "sourceName": "Kitco Metals",
+              "sourceUrl": "https://www.kitco.com/charts/gold"
+            },
+            {
+              "id": "USDJPY",
+              "label": "ドル円（日銀・東京17時の気配値の中間）",
+              "unit": "JPY/USD",
+              "value": 159.625,
+              "status": "delayed",
+              "observedAtUtc": "2026-11-30T08:00:00.000Z",
+              "retrievedAtUtc": "2026-11-30T20:45:37.825Z",
+              "sourceName": "日本銀行",
+              "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261130.pdf"
+            },
+            {
+              "id": "DXY",
+              "label": "ドル指数",
+              "unit": "指数",
+              "value": null,
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
+            },
+            {
+              "id": "UST10Y",
+              "label": "米10年債利回り",
+              "unit": "％",
+              "value": null,
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
+            },
+            {
+              "id": "WTI",
+              "label": "WTI原油",
+              "unit": "USD/バレル",
+              "value": null,
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
+            }
+          ],
+          "revisionOf": null
+        }
+      }
+    },
+    {
+      "role": "history",
       "sha256": "85c15b0519d51cd8eb27a1c845a47585e028a44c82fb444852021dc39fbb071f",
       "manuscript": {
         "kind": "kati-brief-manuscript-v1",
@@ -6816,244 +7125,6 @@
               "sourceName": "米労働統計局（BLS）",
               "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
               "retrievedAtUtc": "2026-10-31T20:45:45.761Z",
-              "unit": "複数指標",
-              "consensus": null,
-              "actual": null,
-              "previous": null,
-              "revisedPrevious": null
-            }
-          ],
-          "prices": [
-            {
-              "id": "XAUUSD",
-              "label": "金現物",
-              "value": null,
-              "unit": "USD/トロイオンス",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "USDJPY",
-              "label": "ドル／円",
-              "value": null,
-              "unit": "JPY/USD",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "DXY",
-              "label": "ドル指数",
-              "value": null,
-              "unit": "指数",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "UST10Y",
-              "label": "米10年債利回り",
-              "value": null,
-              "unit": "％",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "WTI",
-              "label": "WTI原油",
-              "value": null,
-              "unit": "USD/バレル",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            }
-          ],
-          "revisionOf": null
-        }
-      }
-    },
-    {
-      "role": "history",
-      "sha256": "a1a68e6364b7100e029d04c014c1ba53af3b6e25dc9d438fe16d9fee0e8baba6",
-      "manuscript": {
-        "kind": "kati-brief-manuscript-v1",
-        "contentKind": "real",
-        "status": "approved",
-        "revision": 1,
-        "approval": {
-          "approvedAtUtc": "2026-10-30T20:53:02.536Z",
-          "reference": "Editorial review under owner-authorized daily publication workflow"
-        },
-        "evidence": [
-          {
-            "subjectId": "material:gold-selloff",
-            "sourceUrl": "https://www.marketscreener.com/news/tech-rout-drives-gold-to-one-year-low-white-metals-sink-deep-into-oversold-zone-ce785fdbde80f123",
-            "retrievedAtUtc": "2026-10-30T20:49:37.285Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・数値を確認。途中値と清算値、観測事実と独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:fx-dollar-yen",
-            "sourceUrl": "https://www.marketscreener.com/news/yen-set-for-third-straight-daily-gain-against-dollar-after-boj-holds-rates-ce785fdbd08aff20",
-            "retrievedAtUtc": "2026-10-30T20:51:00.660Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・数値を確認。途中値と清算値、観測事実と独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:oil-settlement",
-            "sourceUrl": "https://www.marketscreener.com/news/oil-set-for-fourth-monthly-gain-as-hormuz-tanker-attack-highlights-supply-risks-from-war-ce785fdad08ff622",
-            "retrievedAtUtc": "2026-10-30T20:50:43.017Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・数値を確認。途中値と清算値、観測事実と独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:us-employment-costs",
-            "sourceUrl": "https://www.bls.gov/news.release/eci.nr0.htm",
-            "retrievedAtUtc": "2026-10-30T20:48:30.925Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・数値を確認。途中値と清算値、観測事実と独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:boj-policy-october",
-            "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf",
-            "retrievedAtUtc": "2026-10-30T20:48:58.326Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・数値を確認。途中値と清算値、観測事実と独自の見通しを区別。"
-          },
-          {
-            "subjectId": "indicator:0",
-            "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
-            "retrievedAtUtc": "2026-10-30T20:49:18.883Z",
-            "verification": "reviewed",
-            "note": "公式予定を確認。米国の夏時間終了後のESTをUTC・日本時間に換算。"
-          },
-          {
-            "subjectId": "indicator:1",
-            "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-            "retrievedAtUtc": "2026-10-30T20:48:30.925Z",
-            "verification": "reviewed",
-            "note": "公式予定を確認。米国の夏時間終了後のESTをUTC・日本時間に換算。"
-          },
-          {
-            "subjectId": "indicator:2",
-            "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-            "retrievedAtUtc": "2026-10-30T20:48:30.925Z",
-            "verification": "reviewed",
-            "note": "公式予定を確認。米国の夏時間終了後のESTをUTC・日本時間に換算。"
-          }
-        ],
-        "record": {
-          "id": "kati-daily-2026-10-31-r1",
-          "dateJst": "2026-10-31",
-          "generatedAtUtc": "2026-10-30T20:53:02.535Z",
-          "period": {
-            "startUtc": "2026-10-29T15:00:00.000Z",
-            "endUtc": "2026-10-30T20:52:17.797Z"
-          },
-          "conclusion": [
-            "金は30日の取引で約1年ぶり安値に下落し、株安局面の換金売りリスクと原油高による利上げ警戒が重荷となり得る一方、賃金の伸び鈍化と米金利の低下が続けば下支えとなり得る。",
-            "週末は最新営業日の報道値を参考とし、次の焦点は週明けの原油・ドル・米金利の反応と、日本時間11月3日00:00の米ISM製造業PMI、6日22:30の米雇用統計となる。"
-          ],
-          "materials": [
-            {
-              "id": "gold-selloff",
-              "title": "金現物は約1年ぶり安値、12月限も3.3％安で清算",
-              "fact": "30日18:13 UTC（31日03:13 JST）時点の金現物は3.5％安の1トロイオンス3,880.97ドルで、2025年10月以来の安値。米金先物12月限の30日清算値は3.3％安の3,898.90ドルだった。現物の値は取引途中の観測値で、終値ではない。",
-              "outlook": "【推測】株安が続く局面では換金売りが金にも及ぶ可能性があり、リスク回避が直ちに金高につながるとは限らない。週明けに株価が落ち着き米金利・ドルも低下するなら金の下支えとなり得るが、売り圧力が続けば反発は限られそうだ。",
-              "sourceName": "Reuters／MarketScreener",
-              "sourceUrl": "https://www.marketscreener.com/news/tech-rout-drives-gold-to-one-year-low-white-metals-sink-deep-into-oversold-zone-ce785fdbde80f123",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-10-30",
-              "retrievedAtUtc": "2026-10-30T20:49:37.285Z"
-            },
-            {
-              "id": "fx-dollar-yen",
-              "title": "円は対ドルで小幅高、ドル指数は横ばい",
-              "fact": "30日20:32 UTC（31日05:32 JST）配信のReuters記事では、円は対ドル0.11％高の1ドル157.51円、主要6通貨に対するドル指数は横ばいの101.88。記事は米国債利回りの低下も伝えた。為替の厳密な観測時刻は本文に記載がなく、記事時点の途中値として扱う。",
-              "outlook": "【推測】ドル指数が下落に転じればドル建て金を支え得るが、今回は指数が横ばいで、為替だけで金の反発を判断しにくい。円高が続く場合は、ドル建て金が持ち直しても円換算の上昇幅を抑える可能性がある。",
-              "sourceName": "Reuters／MarketScreener",
-              "sourceUrl": "https://www.marketscreener.com/news/yen-set-for-third-straight-daily-gain-against-dollar-after-boj-holds-rates-ce785fdbd08aff20",
-              "publishedAtUtc": "2026-10-30T20:32:00.000Z",
-              "publishedDate": null,
-              "retrievedAtUtc": "2026-10-30T20:51:00.660Z"
-            },
-            {
-              "id": "oil-settlement",
-              "title": "原油は2％超上昇、WTI清算値104.12ドル",
-              "fact": "30日のWTI原油先物清算値は1バレル104.12ドルで、前日比2.12ドル（2.08％）高。30日に満期を迎えたブレント12月限は2.76ドル（2.4％）高の117.64ドルで清算され、より活発な1月限は2.63ドル高の113.43ドルと報じられた。異なる限月の価格はそのまま連結して比較できない。",
-              "outlook": "【推測】原油高がインフレ懸念と追加利上げ観測を強める場合、金利を生まない金には重荷となり得る。一方で供給不安が安全資産需要を強める経路もあり、週明けは原油だけでなく米金利と金の反応を併せて確認したい。",
-              "sourceName": "Reuters／MarketScreener",
-              "sourceUrl": "https://www.marketscreener.com/news/oil-set-for-fourth-monthly-gain-as-hormuz-tanker-attack-highlights-supply-risks-from-war-ce785fdad08ff622",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-10-30",
-              "retrievedAtUtc": "2026-10-30T20:50:43.017Z"
-            },
-            {
-              "id": "us-employment-costs",
-              "title": "米雇用コストは前期比0.8％増、賃金の伸びは鈍化",
-              "fact": "BLSが30日08:30 EDT（21:30 JST）に公表した7～9月期の民間・州地方政府を合わせた雇用コストは、季節調整済み前期比0.8％増。4～6月期の0.9％増から伸びが縮小し、賃金・給与は0.7％増、福利厚生費は0.9％増だった。雇用コストの前年比は季節調整前で3.4％増。",
-              "outlook": "【推測】賃金の伸びの鈍化がインフレ圧力の緩和と受け止められ、米金利やドルが下がれば金を支え得る。ただし原油高による物価圧力が残る場合は利上げ警戒が弱まらず、この結果だけで金の逆風が解消するとは限らない。",
-              "sourceName": "米労働統計局（BLS）",
-              "sourceUrl": "https://www.bls.gov/news.release/eci.nr0.htm",
-              "publishedAtUtc": "2026-10-30T12:30:00.000Z",
-              "publishedDate": null,
-              "retrievedAtUtc": "2026-10-30T20:48:30.925Z"
-            },
-            {
-              "id": "boj-policy-october",
-              "title": "日銀は1.25％程度を維持、ETF売却ペースを見直し",
-              "fact": "日銀は30日、無担保コール翌日物金利を1.25％程度とする方針を賛成8・反対1で決定した。ETFの年間売却ペースは簿価ベースで3,300億円程度から8,600億円程度へ変更し、2027年1月から実施する。反対委員が提案した1.5％程度への引き上げ案は否決された。",
-              "outlook": "【推測】日銀の政策を受けて円高が進む場合、ドル建て金価格が一定なら円換算の金には下押し要因となる。ドル建て金への波及は円相場だけでは決まらず、ドル全体が弱まり米金利も低下するなら支え、反対なら重荷となるため、週明けの為替と金利の組み合わせに注目したい。",
-              "sourceName": "日本銀行",
-              "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf",
-              "publishedAtUtc": "2026-10-30T03:02:00.000Z",
-              "publishedDate": null,
-              "retrievedAtUtc": "2026-10-30T20:48:58.326Z"
-            }
-          ],
-          "indicators": [
-            {
-              "name": "米ISM製造業PMI（米11/2 10:00 EST／日本11/3 00:00）",
-              "scheduledAtUtc": "2026-11-02T15:00:00.000Z",
-              "sourceName": "ISM",
-              "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
-              "retrievedAtUtc": "2026-10-30T20:49:18.883Z",
-              "unit": "指数",
-              "consensus": null,
-              "actual": null,
-              "previous": null,
-              "revisedPrevious": null
-            },
-            {
-              "name": "米JOLTS求人・2026年9月（米11/3 10:00 EST／日本11/4 00:00）",
-              "scheduledAtUtc": "2026-11-03T15:00:00.000Z",
-              "sourceName": "米労働統計局（BLS）",
-              "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-              "retrievedAtUtc": "2026-10-30T20:48:30.925Z",
-              "unit": "件数",
-              "consensus": null,
-              "actual": null,
-              "previous": null,
-              "revisedPrevious": null
-            },
-            {
-              "name": "米雇用統計・2026年10月（米11/6 08:30 EST／日本11/6 22:30）",
-              "scheduledAtUtc": "2026-11-06T13:30:00.000Z",
-              "sourceName": "米労働統計局（BLS）",
-              "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-              "retrievedAtUtc": "2026-10-30T20:48:30.925Z",
               "unit": "複数指標",
               "consensus": null,
               "actual": null,
