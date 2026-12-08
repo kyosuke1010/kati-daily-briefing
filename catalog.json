@@ -1,9 +1,287 @@
 {
   "kind": "kati-approved-static-briefs-v1",
-  "builtAtUtc": "2026-12-07T20:45:59.125Z",
+  "builtAtUtc": "2026-12-08T20:43:23.057Z",
   "documents": [
     {
       "role": "current",
+      "sha256": "373fd4c897fd1cddb8e6cbcba4444a8fb0df73d1a8be313fe70df59feb959cdb",
+      "manuscript": {
+        "kind": "kati-brief-manuscript-v1",
+        "contentKind": "real",
+        "status": "approved",
+        "revision": 1,
+        "approval": {
+          "approvedAtUtc": "2026-12-08T20:43:23.045Z",
+          "reference": "Editorial review under owner-authorized daily publication workflow"
+        },
+        "evidence": [
+          {
+            "subjectId": "material:gold-slips",
+            "sourceUrl": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+            "retrievedAtUtc": "2026-12-08T20:42:09.835Z",
+            "verification": "reviewed",
+            "note": "金現物価格・比較率・観測時刻と利上げの市場の見方を原報道で確認。"
+          },
+          {
+            "subjectId": "material:dollar-up-yields-down",
+            "sourceUrl": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+            "retrievedAtUtc": "2026-12-08T20:42:54.164Z",
+            "verification": "reviewed",
+            "note": "報道時点のドル指数、米10年債利回りと各変化幅を確認。"
+          },
+          {
+            "subjectId": "material:us-productivity",
+            "sourceUrl": "https://www.bls.gov/news.release/prod2.nr0.htm",
+            "retrievedAtUtc": "2026-12-08T20:42:45.571Z",
+            "verification": "reviewed",
+            "note": "7〜9月期の非農業部門について生産性と単位労働コストの速報・改定を照合。"
+          },
+          {
+            "subjectId": "material:japan-gdp",
+            "sourceUrl": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf",
+            "retrievedAtUtc": "2026-12-08T20:42:45.571Z",
+            "verification": "reviewed",
+            "note": "2次速報の実質GDP前期比と年率、1次速報との比較を公式表で確認。"
+          },
+          {
+            "subjectId": "material:oil-near-two-week-low",
+            "sourceUrl": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+            "retrievedAtUtc": "2026-12-08T20:42:58.560Z",
+            "verification": "reviewed",
+            "note": "WTIとブレントの先物価格、比較率と観測時刻を原報道で確認。"
+          },
+          {
+            "subjectId": "indicator:0",
+            "sourceUrl": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/",
+            "retrievedAtUtc": "2026-12-08T20:42:37.288Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:1",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "retrievedAtUtc": "2026-12-08T20:42:09.835Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:2",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "retrievedAtUtc": "2026-12-08T20:42:09.835Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "indicator:3",
+            "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+            "retrievedAtUtc": "2026-12-08T20:42:30.133Z",
+            "verification": "reviewed",
+            "note": "発表元の公表予定と日本時間への換算を確認。"
+          },
+          {
+            "subjectId": "price:XAUUSD",
+            "sourceUrl": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+            "retrievedAtUtc": "2026-12-08T20:42:09.835Z",
+            "verification": "reviewed",
+            "note": "時点付きの報道値であり終値ではない。"
+          },
+          {
+            "subjectId": "price:USDJPY",
+            "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261208.pdf",
+            "retrievedAtUtc": "2026-12-08T20:42:30.133Z",
+            "verification": "reviewed",
+            "note": "日銀東京17時の160.52〜160.54円の中間。"
+          },
+          {
+            "subjectId": "price:WTI",
+            "sourceUrl": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+            "retrievedAtUtc": "2026-12-08T20:42:58.560Z",
+            "verification": "reviewed",
+            "note": "ロイター報道の先物気配。清算値ではない。"
+          }
+        ],
+        "record": {
+          "id": "kati-daily-2026-12-09-r1",
+          "dateJst": "2026-12-09",
+          "generatedAtUtc": "2026-12-08T20:43:23.044Z",
+          "period": {
+            "startUtc": "2026-12-07T23:00:00.000Z",
+            "endUtc": "2026-12-08T20:43:22.738Z"
+          },
+          "conclusion": [
+            "金現物は9日04:03（日本時間）に3,765.81ドルと前営業日比0.3％安で、ドルの小幅高が重しになる一方、米10年債利回りは低下しました。",
+            "市場では0.25ポイントの米利上げが広く見込まれており、10日04:00のFOMCは決定そのものに加え、来年の金利見通しと、それを受けたドル・米金利の反応が焦点です。"
+          ],
+          "materials": [
+            {
+              "id": "gold-slips",
+              "title": "金現物は小幅安、FOMC前に3,765.81ドル",
+              "fact": "ロイターによると米12月8日14:03（日本時間9日04:03）、金現物は1トロイオンス3,765.81ドルと前営業日比0.3％安。市場は今回のFOMCで0.25ポイントの利上げを広く見込んでいます。",
+              "outlook": "【見方】見込みどおりの利上げでも、来年の金利見通しが市場の想定より高ければ、米金利とドルが上がって金には逆風です。追加利上げに慎重な姿勢が示され、米金利が下がれば、金を支える材料になります。",
+              "sourceName": "Reuters",
+              "sourceUrl": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+              "retrievedAtUtc": "2026-12-08T20:42:09.835Z",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-08"
+            },
+            {
+              "id": "dollar-up-yields-down",
+              "title": "ドルは小幅高、米10年債利回りは低下",
+              "fact": "米12月8日のロイター報道では、ドル指数は報道時点で0.04％高の104.69、米10年債利回りは0.019ポイント低い4.985％でした。",
+              "outlook": "【見方】ドル高は他通貨で金を買う負担を増やす一方、米金利の低下は利息を生まない金の相対的な不利を和らげます。今回は両者が逆向きで、FOMC後にドルと金利が同方向に動くかが金の反応を見る手掛かりです。",
+              "sourceName": "Reuters",
+              "sourceUrl": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+              "retrievedAtUtc": "2026-12-08T20:42:54.164Z",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-08"
+            },
+            {
+              "id": "us-productivity",
+              "title": "米生産性は上方改定、単位労働コストは2.0％低下",
+              "fact": "米労働統計局の7〜9月期改定値では、非農業部門の労働生産性は前期比年率4.9％増（速報3.6％増）、単位労働コストは2.0％減（同0.7％減）でした。",
+              "outlook": "【見方】生産性の改善で単位当たりの人件費が抑えられれば、追加利上げの必要性が後退し、金には支えになります。ただしこれは7〜9月の数字で、11月の物価圧力が実際に弱まったかは10日22:30の米CPIで確認したいところです。",
+              "sourceName": "米労働統計局",
+              "sourceUrl": "https://www.bls.gov/news.release/prod2.nr0.htm",
+              "retrievedAtUtc": "2026-12-08T20:42:45.571Z",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-08"
+            },
+            {
+              "id": "japan-gdp",
+              "title": "日本の7〜9月期実質GDP、年率0.8％減へ下方改定",
+              "fact": "内閣府が12月8日に公表した2次速報で、7〜9月期の実質GDPは前期比0.2％減、年率0.8％減。1次速報の前期比ほぼ横ばい、年率0.1％減から下方改定されました。",
+              "outlook": "【見方】景気の弱さから日銀の利上げ観測が後退すれば、円には下押し圧力がかかり、円換算の金価格には支えになります。ドル建ての金は、ドル円だけでなく米金利とドル全体の動きで見たいところです。",
+              "sourceName": "内閣府",
+              "sourceUrl": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf",
+              "retrievedAtUtc": "2026-12-08T20:42:45.571Z",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-08"
+            },
+            {
+              "id": "oil-near-two-week-low",
+              "title": "原油は約2週間ぶりの安値圏",
+              "fact": "ロイターによると米12月8日12:37（日本時間9日02:37）、WTIは1バレル81.53ドル、ブレントは89.81ドルと、いずれも前営業日比約0.1％安でした。",
+              "outlook": "【見方】原油安が続けば、エネルギー由来の物価圧力と米利上げへの警戒を和らげ、金の支えになり得ます。一方、供給不安で原油が再び上がれば、金利面ではその支えが弱まります。",
+              "sourceName": "Reuters",
+              "sourceUrl": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+              "retrievedAtUtc": "2026-12-08T20:42:58.560Z",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-08"
+            }
+          ],
+          "indicators": [
+            {
+              "name": "カナダ中銀の政策発表（12/9 23:45 JST）",
+              "scheduledAtUtc": "2026-12-09T14:45:00.000Z",
+              "unit": "政策発表",
+              "sourceName": "カナダ銀行",
+              "sourceUrl": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/",
+              "retrievedAtUtc": "2026-12-08T20:42:37.288Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "米FOMC政策発表（12/10 04:00 JST）",
+              "scheduledAtUtc": "2026-12-09T19:00:00.000Z",
+              "unit": "政策発表",
+              "sourceName": "米連邦準備制度理事会",
+              "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+              "retrievedAtUtc": "2026-12-08T20:42:09.835Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "FRB議長会見（12/10 04:30 JST）",
+              "scheduledAtUtc": "2026-12-09T19:30:00.000Z",
+              "unit": "記者会見",
+              "sourceName": "米連邦準備制度理事会",
+              "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+              "retrievedAtUtc": "2026-12-08T20:42:09.835Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            },
+            {
+              "name": "米11月消費者物価指数（12/10 22:30 JST）",
+              "scheduledAtUtc": "2026-12-10T13:30:00.000Z",
+              "unit": "％",
+              "sourceName": "米労働統計局",
+              "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+              "retrievedAtUtc": "2026-12-08T20:42:30.133Z",
+              "consensus": null,
+              "actual": null,
+              "previous": null,
+              "revisedPrevious": null
+            }
+          ],
+          "prices": [
+            {
+              "id": "XAUUSD",
+              "label": "金現物（12/9 04:03 JSTの報道値）",
+              "unit": "USD/トロイオンス",
+              "value": 3765.81,
+              "status": "delayed",
+              "observedAtUtc": "2026-12-08T19:03:00.000Z",
+              "sourceName": "Reuters",
+              "sourceUrl": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+              "retrievedAtUtc": "2026-12-08T20:42:09.835Z"
+            },
+            {
+              "id": "USDJPY",
+              "label": "ドル円（12/8 東京17時の中値）",
+              "unit": "JPY/USD",
+              "value": 160.53,
+              "status": "delayed",
+              "observedAtUtc": "2026-12-08T08:00:00.000Z",
+              "sourceName": "日本銀行",
+              "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261208.pdf",
+              "retrievedAtUtc": "2026-12-08T20:42:30.133Z"
+            },
+            {
+              "id": "DXY",
+              "label": "ドル指数",
+              "unit": "指数",
+              "value": null,
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null,
+              "retrievedAtUtc": null
+            },
+            {
+              "id": "UST10Y",
+              "label": "米10年債利回り",
+              "unit": "％",
+              "value": null,
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null,
+              "retrievedAtUtc": null
+            },
+            {
+              "id": "WTI",
+              "label": "WTI原油先物（12/9 02:37 JSTの報道値）",
+              "unit": "USD/バレル",
+              "value": 81.53,
+              "status": "delayed",
+              "observedAtUtc": "2026-12-08T17:37:00.000Z",
+              "sourceName": "Reuters",
+              "sourceUrl": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+              "retrievedAtUtc": "2026-12-08T20:42:58.560Z"
+            }
+          ],
+          "revisionOf": null
+        }
+      }
+    },
+    {
+      "role": "history",
       "sha256": "8fa22ccd41f71c5b6c2cb59ac978f8d31e82e3c99971730aacdf9b4d6b19d724",
       "manuscript": {
         "kind": "kati-brief-manuscript-v1",
@@ -7152,207 +7430,6 @@
               "sourceName": "米労働統計局（BLS）",
               "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
               "retrievedAtUtc": "2026-11-08T20:40:52.702Z",
-              "unit": "複数指標",
-              "consensus": null,
-              "actual": null,
-              "previous": null,
-              "revisedPrevious": null
-            }
-          ],
-          "prices": [
-            {
-              "id": "XAUUSD",
-              "label": "金現物",
-              "value": null,
-              "unit": "USD/トロイオンス",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "USDJPY",
-              "label": "ドル／円",
-              "value": null,
-              "unit": "JPY/USD",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "DXY",
-              "label": "ドル指数",
-              "value": null,
-              "unit": "指数",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "UST10Y",
-              "label": "米10年債利回り",
-              "value": null,
-              "unit": "％",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "WTI",
-              "label": "WTI原油",
-              "value": null,
-              "unit": "USD/バレル",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            }
-          ],
-          "revisionOf": null
-        }
-      }
-    },
-    {
-      "role": "history",
-      "sha256": "4603360635ce5a766cbde271771a1a7597df40c32e8aac8954d76e207e8bac49",
-      "manuscript": {
-        "kind": "kati-brief-manuscript-v1",
-        "contentKind": "real",
-        "status": "approved",
-        "revision": 1,
-        "approval": {
-          "approvedAtUtc": "2026-11-07T20:48:58.652Z",
-          "reference": "Editorial review under owner-authorized daily publication workflow"
-        },
-        "evidence": [
-          {
-            "subjectId": "material:gold-futures-settlement",
-            "sourceUrl": "https://in.marketscreener.com/news/gold-drops-but-stays-on-track-for-best-week-in-over-two-months-ce785fd2d980f622",
-            "retrievedAtUtc": "2026-11-07T20:46:50.000Z",
-            "verification": "reviewed",
-            "note": "ReutersのMarketScreener転載本文で12月限の清算値と騰落を確認。現物の場中値・ページ内の別商品価格とは区別。清算計算の時刻は補完しない。"
-          },
-          {
-            "subjectId": "material:china-gold-reserves",
-            "sourceUrl": "https://www.safe.gov.cn/safe/2026/0205/27113.html",
-            "retrievedAtUtc": "2026-11-07T20:46:50.000Z",
-            "verification": "reviewed",
-            "note": "SAFE公式発表からリンクされた公式表の9月・10月の黄金数量を照合。83万オンスの差とトン換算を検算。24カ月連続という二次報道は採用しない。"
-          },
-          {
-            "subjectId": "material:iran-route-taskforce",
-            "sourceUrl": "https://www.reuters.com/world/middle-east/expanding-naval-blockade-us-military-looks-restrict-iranian-land-commerce-2026-11-07/",
-            "retrievedAtUtc": "2026-11-07T20:46:33.569Z",
-            "verification": "reviewed",
-            "note": "Reuters本文とAnadolu独自本文で部隊設置・対象経路を照合。発表と将来の実効性を区別し、市場への影響は推測。"
-          },
-          {
-            "subjectId": "material:qatar-mediation-continues",
-            "sourceUrl": "https://www.reuters.com/world/middle-east/qatar-says-its-mediation-efforts-between-us-iran-continue-prevent-escalation-2026-11-07/",
-            "retrievedAtUtc": "2026-11-07T20:46:33.569Z",
-            "verification": "reviewed",
-            "note": "Reuters本文で仲介継続を確認。カタール国際メディア局公式検索抜粋も交渉継続を裏付けるが、公式ページ本文取得はタイムアウト。合意成立とは記載しない。"
-          },
-          {
-            "subjectId": "indicator:0",
-            "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-            "retrievedAtUtc": "2026-11-07T20:46:55.102Z",
-            "verification": "reviewed",
-            "note": "BLS公式予定表で10月分の発表日と08:30米東部時間を新たに確認。ESTからUTC・JSTへ換算し、予想等は補完しない。"
-          },
-          {
-            "subjectId": "indicator:1",
-            "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-            "retrievedAtUtc": "2026-11-07T20:46:55.102Z",
-            "verification": "reviewed",
-            "note": "BLS公式予定表で10月分の発表日と08:30米東部時間を新たに確認。ESTからUTC・JSTへ換算し、予想等は補完しない。"
-          }
-        ],
-        "record": {
-          "id": "kati-daily-2026-11-08-r1",
-          "dateJst": "2026-11-08",
-          "generatedAtUtc": "2026-11-07T20:48:58.650Z",
-          "period": {
-            "startUtc": "2026-11-06T15:00:00.000Z",
-            "endUtc": "2026-11-07T20:48:57.045Z"
-          },
-          "conclusion": [
-            "日曜版は直近営業日11月6日の金先物清算値を確認し、週末に公表された中国の金準備増加と中東の外交・軍事動向を整理します。",
-            "【推測】週明けは金の安全資産需要と米金利・ドルの動きの綱引きになり得ます。10日22:30 JSTの米CPIを控え、交渉の期待だけでなく具体的な合意や供給状況を確認したい局面です。"
-          ],
-          "materials": [
-            {
-              "id": "gold-futures-settlement",
-              "title": "米金先物の清算値を確認",
-              "fact": "日曜版で参照する直近営業日11月6日のCOMEX金12月限は、1トロイオンス4,074.90ドルで清算し、前日比0.9％下落した。先物の清算値であり、金現物の終値や日曜の現在値ではない。",
-              "outlook": "【推測】米金利やドルの上昇が週明けも続く場合は、利息を生まない金を保有する負担感が強まりやすい。一方、物価指標でインフレの鈍化が確認される場合は、金利上昇への警戒が和らぎ金を支える可能性がある。",
-              "sourceName": "Reuters（MarketScreener転載本文）",
-              "sourceUrl": "https://in.marketscreener.com/news/gold-drops-but-stays-on-track-for-best-week-in-over-two-months-ce785fd2d980f622",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-11-06",
-              "retrievedAtUtc": "2026-11-07T20:46:50.000Z"
-            },
-            {
-              "id": "china-gold-reserves",
-              "title": "中国の金準備が83万オンス増",
-              "fact": "7日発表の中国公式統計で、10月末の金準備は7,830万トロイオンス。9月末の7,747万オンスから83万オンス（約25.8トン）増えた。これは10月末残高の変化で、発表当日の購入量ではない。",
-              "outlook": "【推測】中央銀行による準備分散が続くと受け止められれば、金への中長期的な需要期待を支える可能性がある。一方、短期の米金利やドル上昇が優勢なら、準備増加のニュースだけで金相場が上向くとは限らない。",
-              "sourceName": "中国 国家外貨管理局（SAFE）",
-              "sourceUrl": "https://www.safe.gov.cn/safe/2026/0205/27113.html",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-11-07",
-              "retrievedAtUtc": "2026-11-07T20:46:50.000Z"
-            },
-            {
-              "id": "iran-route-taskforce",
-              "title": "米軍、イランの陸上輸送を対象に新部隊",
-              "fact": "Reutersは11月7日、米軍がイランの陸上国境とカスピ海経由の先端兵器・制裁対象物資の移動を抑える「Task Force Iron Gate」を設けると報じた。米政府の他機関と連携する方針で、海上封鎖に加えた圧力強化となる。",
-              "outlook": "【推測】対立の深刻化が原油の供給不安を強めれば、週明けの金には安全資産需要が向かう可能性がある。一方、原油高が米金利とドルを押し上げる場合は金の上値を抑え得るため、一方向の上昇を前提にはできない。",
-              "sourceName": "Reuters",
-              "sourceUrl": "https://www.reuters.com/world/middle-east/expanding-naval-blockade-us-military-looks-restrict-iranian-land-commerce-2026-11-07/",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-11-07",
-              "retrievedAtUtc": "2026-11-07T20:46:33.569Z"
-            },
-            {
-              "id": "qatar-mediation-continues",
-              "title": "カタールは仲介継続を表明、合意は未確定",
-              "fact": "11月7日付Reutersによると、カタール首相は米国とイランの仲介を続け、地域情勢の制御不能化を防ぐ考えを示した。交渉の進展と解決への自信に言及したが、成立した和平合意の発表ではない。",
-              "outlook": "【推測】具体的な合意や航行の正常化が確認されれば、金の安全資産需要と原油の供給不安が和らぐ可能性がある。一方、交渉の継続にとどまり緊張が増す場合は、週明けの価格変動が大きくなるおそれがある。",
-              "sourceName": "Reuters",
-              "sourceUrl": "https://www.reuters.com/world/middle-east/qatar-says-its-mediation-efforts-between-us-iran-continue-prevent-escalation-2026-11-07/",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-11-07",
-              "retrievedAtUtc": "2026-11-07T20:46:33.569Z"
-            }
-          ],
-          "indicators": [
-            {
-              "name": "米消費者物価指数（CPI）・2026年10月（米11/10 08:30 EST／日本11/10 22:30）",
-              "scheduledAtUtc": "2026-11-10T13:30:00.000Z",
-              "sourceName": "米労働統計局（BLS）",
-              "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-              "retrievedAtUtc": "2026-11-07T20:46:55.102Z",
-              "unit": "複数指標",
-              "consensus": null,
-              "actual": null,
-              "previous": null,
-              "revisedPrevious": null
-            },
-            {
-              "name": "米生産者物価指数（PPI）・2026年10月（米11/13 08:30 EST／日本11/13 22:30）",
-              "scheduledAtUtc": "2026-11-13T13:30:00.000Z",
-              "sourceName": "米労働統計局（BLS）",
-              "sourceUrl": "https://www.bls.gov/schedule/2026/11_sched.htm",
-              "retrievedAtUtc": "2026-11-07T20:46:55.102Z",
               "unit": "複数指標",
               "consensus": null,
               "actual": null,
