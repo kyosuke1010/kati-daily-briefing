@@ -1,56 +1,49 @@
 {
   "kind": "kati-approved-static-briefs-v1",
-  "builtAtUtc": "2026-12-18T21:10:03.389Z",
+  "builtAtUtc": "2026-12-19T21:10:05.032Z",
   "documents": [
     {
       "role": "current",
-      "sha256": "9a28c72624b865d53c6c4414a5213514bba34235bd6d59e1d091f4a1fe07a30b",
+      "sha256": "b15f39e77ab5a9f1bfaf020b3e0a6908894e1320c7ce169c721338f8c4bd3091",
       "manuscript": {
         "kind": "kati-brief-manuscript-v1",
         "contentKind": "real",
         "status": "approved",
         "revision": 1,
         "approval": {
-          "approvedAtUtc": "2026-12-18T21:10:03.389Z",
+          "approvedAtUtc": "2026-12-19T21:10:05.032Z",
           "reference": "公開を承認済みの朝刊手順による自動発行。公式資料の出典・日付・形式を機械照合。個別の人手審査なし。"
         },
         "evidence": [
           {
-            "subjectId": "material:boj",
-            "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-            "retrievedAtUtc": "2026-12-18T21:10:02.192Z",
-            "verification": "reviewed",
-            "note": "公式公表一覧の日付、対象資料、配信元を照合。記載時刻は一覧への掲載時刻です。"
-          },
-          {
             "subjectId": "material:ecb-cross",
             "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-            "retrievedAtUtc": "2026-12-18T21:10:03.387Z",
+            "retrievedAtUtc": "2026-12-19T21:10:05.030Z",
             "verification": "reviewed",
             "note": "2026-12-18の公表系列を確認。日次値は取引時点の気配値ではありません。"
           },
           {
             "subjectId": "material:real-yield",
             "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
-            "retrievedAtUtc": "2026-12-18T21:10:02.591Z",
+            "retrievedAtUtc": "2026-12-19T21:10:04.174Z",
             "verification": "reviewed",
             "note": "2026-12-18の公表系列を確認。日次値は取引時点の気配値ではありません。"
           },
           {
             "subjectId": "material:nominal-yield",
             "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
-            "retrievedAtUtc": "2026-12-18T21:10:02.716Z",
+            "retrievedAtUtc": "2026-12-19T21:10:04.262Z",
             "verification": "reviewed",
             "note": "2026-12-18の公表系列を確認。日次値は取引時点の気配値ではありません。"
           }
         ],
         "record": {
-          "id": "kati-daily-2026-12-19-r1",
-          "dateJst": "2026-12-19",
-          "generatedAtUtc": "2026-12-18T21:10:03.389Z",
+          "id": "kati-daily-2026-12-20-r1",
+          "dateJst": "2026-12-20",
+          "generatedAtUtc": "2026-12-19T21:10:05.032Z",
           "period": {
             "startUtc": "2026-12-17T15:00:00.000Z",
-            "endUtc": "2026-12-18T21:10:03.387Z"
+            "endUtc": "2026-12-19T21:10:05.030Z"
           },
           "conclusion": [
             "週末の振り返りです。12月18日の米10年実質金利は2.84％。前回の公表値から2bp低下しました。",
@@ -58,24 +51,13 @@
           ],
           "materials": [
             {
-              "id": "boj",
-              "title": "日銀が金融市場調節方針の変更を発表",
-              "fact": "日本銀行の公表一覧に、日本時間12月18日 12:40付で政策決定文が掲載されました。",
-              "outlook": "【見方】円相場は日米の金利差と先行き見通しの両方に反応します。円建ての金を読む際は、ドル円とドル建ての金の動きを分けて見ます。",
-              "sourceName": "日本銀行",
-              "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-              "retrievedAtUtc": "2026-12-18T21:10:02.192Z",
-              "publishedDate": null,
-              "publishedAtUtc": "2026-12-18T03:40:00.000Z"
-            },
-            {
               "id": "ecb-cross",
               "title": "ドル円の換算値は前回比0.31円の円安",
               "fact": "12月18日の欧州中央銀行の参考値は、1ユーロ当たり172.87円、1.0704ドル。円の値をドルの値で割ると、1ドル約161.50円です。12月17日は同じ計算で約161.19円でした。",
               "outlook": "【見方】ドル建ての金価格が同じなら、円換算した金の価格は上がる方向です。円に対するドルの強さだけでドル全体の動きは判断できません。",
               "sourceName": "欧州中央銀行",
               "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-              "retrievedAtUtc": "2026-12-18T21:10:03.387Z",
+              "retrievedAtUtc": "2026-12-19T21:10:05.030Z",
               "publishedDate": "2026-12-18",
               "publishedAtUtc": null
             },
@@ -86,7 +68,7 @@
               "outlook": "【見方】金と米物価連動債の利回り差が縮む方向です。ドルが上昇していれば、金を支える効果は弱まる可能性があります。",
               "sourceName": "米財務省",
               "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
-              "retrievedAtUtc": "2026-12-18T21:10:02.591Z",
+              "retrievedAtUtc": "2026-12-19T21:10:04.174Z",
               "publishedDate": "2026-12-18",
               "publishedAtUtc": null
             },
@@ -97,7 +79,7 @@
               "outlook": "【見方】名目金利は実質金利とインフレ見通しの両方に反応します。金への影響を考えるには、実質金利と同じ方向に動いたかが手掛かりです。",
               "sourceName": "米財務省",
               "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
-              "retrievedAtUtc": "2026-12-18T21:10:02.716Z",
+              "retrievedAtUtc": "2026-12-19T21:10:04.262Z",
               "publishedDate": "2026-12-18",
               "publishedAtUtc": null
             }
@@ -158,6 +140,168 @@
               "sourceUrl": null,
               "retrievedAtUtc": null,
               "observedAtUtc": null
+            }
+          ],
+          "revisionOf": null
+        }
+      }
+    },
+    {
+      "role": "history",
+      "sha256": "9a28c72624b865d53c6c4414a5213514bba34235bd6d59e1d091f4a1fe07a30b",
+      "manuscript": {
+        "kind": "kati-brief-manuscript-v1",
+        "contentKind": "real",
+        "status": "approved",
+        "revision": 1,
+        "approval": {
+          "approvedAtUtc": "2026-12-18T21:10:03.389Z",
+          "reference": "公開を承認済みの朝刊手順による自動発行。公式資料の出典・日付・形式を機械照合。個別の人手審査なし。"
+        },
+        "evidence": [
+          {
+            "subjectId": "material:boj",
+            "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+            "retrievedAtUtc": "2026-12-18T21:10:02.192Z",
+            "verification": "reviewed",
+            "note": "公式公表一覧の日付、対象資料、配信元を照合。記載時刻は一覧への掲載時刻です。"
+          },
+          {
+            "subjectId": "material:ecb-cross",
+            "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+            "retrievedAtUtc": "2026-12-18T21:10:03.387Z",
+            "verification": "reviewed",
+            "note": "2026-12-18の公表系列を確認。日次値は取引時点の気配値ではありません。"
+          },
+          {
+            "subjectId": "material:real-yield",
+            "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "retrievedAtUtc": "2026-12-18T21:10:02.591Z",
+            "verification": "reviewed",
+            "note": "2026-12-18の公表系列を確認。日次値は取引時点の気配値ではありません。"
+          },
+          {
+            "subjectId": "material:nominal-yield",
+            "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+            "retrievedAtUtc": "2026-12-18T21:10:02.716Z",
+            "verification": "reviewed",
+            "note": "2026-12-18の公表系列を確認。日次値は取引時点の気配値ではありません。"
+          }
+        ],
+        "record": {
+          "id": "kati-daily-2026-12-19-r1",
+          "dateJst": "2026-12-19",
+          "generatedAtUtc": "2026-12-18T21:10:03.389Z",
+          "period": {
+            "startUtc": "2026-12-17T15:00:00.000Z",
+            "endUtc": "2026-12-18T21:10:03.387Z"
+          },
+          "conclusion": [
+            "週末の振り返りです。12月18日の米10年実質金利は2.84％。前回の公表値から2bp低下しました。",
+            "12月18日の欧州中央銀行の参考値から計算したドル円は約161.50円で、前回比0.31円の円安でした。"
+          ],
+          "materials": [
+            {
+              "id": "boj",
+              "title": "日銀が金融市場調節方針の変更を発表",
+              "fact": "日本銀行の公表一覧に、日本時間12月18日 12:40付で政策決定文が掲載されました。",
+              "outlook": "【見方】円相場は日米の金利差と先行き見通しの両方に反応します。円建ての金を読む際は、ドル円とドル建ての金の動きを分けて見ます。",
+              "sourceName": "日本銀行",
+              "sourceUrl": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+              "publishedAtUtc": "2026-12-18T03:40:00.000Z",
+              "publishedDate": null,
+              "retrievedAtUtc": "2026-12-18T21:10:02.192Z"
+            },
+            {
+              "id": "ecb-cross",
+              "title": "ドル円の換算値は前回比0.31円の円安",
+              "fact": "12月18日の欧州中央銀行の参考値は、1ユーロ当たり172.87円、1.0704ドル。円の値をドルの値で割ると、1ドル約161.50円です。12月17日は同じ計算で約161.19円でした。",
+              "outlook": "【見方】ドル建ての金価格が同じなら、円換算した金の価格は上がる方向です。円に対するドルの強さだけでドル全体の動きは判断できません。",
+              "sourceName": "欧州中央銀行",
+              "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-18",
+              "retrievedAtUtc": "2026-12-18T21:10:03.387Z"
+            },
+            {
+              "id": "real-yield",
+              "title": "米10年実質金利は2bp低下",
+              "fact": "12月17日の2.86％から12月18日の2.84％へ。差は0.02ポイントです。米財務省の物価連動国債から算出した実質利回りです。",
+              "outlook": "【見方】金と米物価連動債の利回り差が縮む方向です。ドルが上昇していれば、金を支える効果は弱まる可能性があります。",
+              "sourceName": "米財務省",
+              "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-18",
+              "retrievedAtUtc": "2026-12-18T21:10:02.591Z"
+            },
+            {
+              "id": "nominal-yield",
+              "title": "米10年債利回りは1bp低下",
+              "fact": "12月17日の4.99％から12月18日の4.98％へ。差は0.01ポイントです。米財務省の国債利回り曲線から算出した名目利回りです。",
+              "outlook": "【見方】名目金利は実質金利とインフレ見通しの両方に反応します。金への影響を考えるには、実質金利と同じ方向に動いたかが手掛かりです。",
+              "sourceName": "米財務省",
+              "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+              "publishedAtUtc": null,
+              "publishedDate": "2026-12-18",
+              "retrievedAtUtc": "2026-12-18T21:10:02.716Z"
+            }
+          ],
+          "indicators": [],
+          "prices": [
+            {
+              "id": "XAUUSD",
+              "label": "金現物",
+              "value": null,
+              "unit": "USD/トロイオンス",
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
+            },
+            {
+              "id": "USDJPY",
+              "label": "ドル円",
+              "value": null,
+              "unit": "JPY/USD",
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
+            },
+            {
+              "id": "DXY",
+              "label": "ドル指数",
+              "value": null,
+              "unit": "指数",
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
+            },
+            {
+              "id": "UST10Y",
+              "label": "米10年債利回り",
+              "value": null,
+              "unit": "％",
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
+            },
+            {
+              "id": "WTI",
+              "label": "WTI原油先物",
+              "value": null,
+              "unit": "USD/バレル",
+              "status": "unconfirmed",
+              "observedAtUtc": null,
+              "retrievedAtUtc": null,
+              "sourceName": null,
+              "sourceUrl": null
             }
           ],
           "revisionOf": null
@@ -7104,225 +7248,6 @@
               "retrievedAtUtc": "2026-11-19T20:51:05.000Z",
               "sourceName": "Kitco（現物Bid・参考値）",
               "sourceUrl": "https://www.kitco.com/charts/gold"
-            },
-            {
-              "id": "USDJPY",
-              "label": "ドル／円",
-              "value": null,
-              "unit": "JPY/USD",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "DXY",
-              "label": "ドル指数",
-              "value": null,
-              "unit": "指数",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "UST10Y",
-              "label": "米10年債利回り",
-              "value": null,
-              "unit": "％",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            },
-            {
-              "id": "WTI",
-              "label": "WTI原油",
-              "value": null,
-              "unit": "USD/バレル",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
-            }
-          ],
-          "revisionOf": null
-        }
-      }
-    },
-    {
-      "role": "history",
-      "sha256": "a7713198d7b08bd14c1d36c9c8bba152df0fc0c0e7fd375f6a5e545821c4712a",
-      "manuscript": {
-        "kind": "kati-brief-manuscript-v1",
-        "contentKind": "real",
-        "status": "approved",
-        "revision": 1,
-        "approval": {
-          "approvedAtUtc": "2026-11-18T20:46:36.192Z",
-          "reference": "Editorial review under owner-authorized daily publication workflow"
-        },
-        "evidence": [
-          {
-            "subjectId": "material:gold-14-month-low",
-            "sourceUrl": "https://ae.marketscreener.com/news/gold-drops-to-14-month-low-as-dollar-yields-rise-on-hawkish-fed-rhetoric-ce785edddd8cf126",
-            "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・事実を確認し、報道値と現在値、独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:fed-minutes-rates",
-            "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-            "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・事実を確認し、報道値と現在値、独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:us-construction-mixed",
-            "sourceUrl": "https://www.census.gov/construction/nrc/pdf/newresconst_202610.pdf",
-            "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・事実を確認し、報道値と現在値、独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:dxy-hits-19-month-high",
-            "sourceUrl": "https://uk.marketscreener.com/news/dollar-at-19-month-high-as-data-policymakers-cement-december-rate-hike-bets-ce785eddd88df625",
-            "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・事実を確認し、報道値と現在値、独自の見通しを区別。"
-          },
-          {
-            "subjectId": "material:boj-dollar-yen-reference",
-            "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261118.pdf",
-            "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-            "verification": "reviewed",
-            "note": "出典本文の対象日・事実を確認し、報道値と現在値、独自の見通しを区別。"
-          },
-          {
-            "subjectId": "indicator:0",
-            "sourceUrl": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-            "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-            "verification": "reviewed",
-            "note": "公式本文の発表予定日・時刻を確認。日本時間および米国標準時間からUTCへ換算。"
-          },
-          {
-            "subjectId": "indicator:1",
-            "sourceUrl": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-            "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-            "verification": "reviewed",
-            "note": "公式本文の発表予定日・時刻を確認。日本時間および米国標準時間からUTCへ換算。"
-          }
-        ],
-        "record": {
-          "id": "kati-daily-2026-11-19-r1",
-          "dateJst": "2026-11-19",
-          "generatedAtUtc": "2026-11-18T20:46:36.188Z",
-          "period": {
-            "startUtc": "2026-11-17T21:00:00.000Z",
-            "endUtc": "2026-11-18T20:46:36.188Z"
-          },
-          "conclusion": [
-            "18日の金現物は一時1トロイオンス3,734.76ドルと約14カ月ぶりの安値を付け、ドル高と米金利上昇が重荷となりました。",
-            "今朝公表のFOMC議事要旨では追加利上げが妥当になりそうだとの見方が広く共有され、今夜22:30の米雇用・製造業指標を受けてドル高と米金利上昇が続くかが焦点です。"
-          ],
-          "materials": [
-            {
-              "id": "gold-14-month-low",
-              "title": "金現物は約14カ月ぶりの安値",
-              "fact": "Reutersによると、18日16:43 UTC（19日01:43 JST）の金現物は3％安の1トロイオンス3,736.06ドル。一時3,734.76ドルと2025年9月26日以来の安値をつけました。いずれもFOMC議事要旨の公表前の取引で、現在値や終値ではありません。",
-              "outlook": "【推測】米利上げ観測でドル高と米金利上昇が続けば、金の上値は抑えられやすくなります。今夜の米指標でドルと金利がともに下がるかが、反発の持続を見る手掛かりです。",
-              "sourceName": "Reuters／MarketScreener",
-              "sourceUrl": "https://ae.marketscreener.com/news/gold-drops-to-14-month-low-as-dollar-yields-rise-on-hawkish-fed-rhetoric-ce785edddd8cf126",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-11-18",
-              "retrievedAtUtc": "2026-11-18T20:45:44.000Z"
-            },
-            {
-              "id": "fed-minutes-rates",
-              "title": "FOMC議事要旨、追加利上げを見込む参加者が大勢",
-              "fact": "日本時間19日04:00に公表された10月27〜28日会合の議事要旨では、ほぼ全員が、物価と雇用が基本シナリオどおりなら追加利上げが妥当になりそうだと判断。一部の参加者は物価指標次第で次回に0.25ポイントを超える利上げも検討し得ると指摘しました。決定ではありません。",
-              "outlook": "【推測】市場が今後の利上げ幅をさらに織り込んでドルや米金利が上がれば、金には逆風です。議事要旨は10月時点の議論なので、直近の指標がその見方を強めるかに注目です。",
-              "sourceName": "米連邦準備制度理事会（FRB）",
-              "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-              "publishedAtUtc": "2026-11-18T19:00:00.000Z",
-              "publishedDate": null,
-              "retrievedAtUtc": "2026-11-18T20:45:44.000Z"
-            },
-            {
-              "id": "us-construction-mixed",
-              "title": "米住宅着工は増加、建設許可は減少",
-              "fact": "米国勢調査局と住宅都市開発省が発表した10月の住宅着工は季節調整済み年率130.9万戸、改定後の9月比9.9％増でした。ただし誤差幅は±16.8ポイントで、増減方向は統計的に明確ではありません。建設許可は129.5万戸で、改定後の9月比7.4％減でした。",
-              "outlook": "【推測】先行する許可の減少が住宅需要の鈍化を示し、米金利の低下につながれば金の支えになります。一方、着工と許可が逆方向に動いており、この発表だけで景気判断は固まりません。",
-              "sourceName": "米国勢調査局・米住宅都市開発省",
-              "sourceUrl": "https://www.census.gov/construction/nrc/pdf/newresconst_202610.pdf",
-              "publishedAtUtc": "2026-11-18T13:30:00.000Z",
-              "publishedDate": null,
-              "retrievedAtUtc": "2026-11-18T20:45:44.000Z"
-            },
-            {
-              "id": "dxy-hits-19-month-high",
-              "title": "ドル指数は一時約19カ月ぶりの高値",
-              "fact": "18日11:45 UTC掲載のReutersによると、ドル指数は0.18％高の103.8と2025年4月以来の高値。ユーロも対ドルで一時2025年4月以来の安値をつけました。記事内の取引中の値で、現在値や終値ではありません。",
-              "outlook": "【推測】幅広いドル高が続くと、他通貨の保有者にとってドル建て金が割高になり、戻りを抑えやすくなります。逆に利上げ観測が強まらずドルが反落すれば、金の下押しが和らぐ余地があります。",
-              "sourceName": "Reuters／MarketScreener",
-              "sourceUrl": "https://uk.marketscreener.com/news/dollar-at-19-month-high-as-data-policymakers-cement-december-rate-hike-bets-ce785eddd88df625",
-              "publishedAtUtc": "2026-11-18T11:45:00.000Z",
-              "publishedDate": null,
-              "retrievedAtUtc": "2026-11-18T20:45:44.000Z"
-            },
-            {
-              "id": "boj-dollar-yen-reference",
-              "title": "東京17時のドル円は159円台半ば",
-              "fact": "日銀の18日外国為替市況では、ドル円は09:00 JSTに159.48〜50円、17:00 JSTに159.34〜36円。東京市場の時点値で、NY終値や現在値ではありません。",
-              "outlook": "【推測】円建て金はドル建て金とドル円の両方に左右されます。ドル高でも対円でドルが伸びなければ、ドル建て金の下落を円安が和らげる効果は限られます。",
-              "sourceName": "日本銀行",
-              "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261118.pdf",
-              "publishedAtUtc": null,
-              "publishedDate": "2026-11-18",
-              "retrievedAtUtc": "2026-11-18T20:45:44.000Z"
-            }
-          ],
-          "indicators": [
-            {
-              "name": "米新規失業保険申請件数（11/19 22:30 JST）",
-              "scheduledAtUtc": "2026-11-19T13:30:00.000Z",
-              "sourceName": "ニューヨーク連邦準備銀行",
-              "sourceUrl": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-              "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-              "unit": "件数",
-              "consensus": null,
-              "actual": null,
-              "previous": null,
-              "revisedPrevious": null
-            },
-            {
-              "name": "米フィラデルフィア連銀製造業景況指数（11/19 22:30 JST）",
-              "scheduledAtUtc": "2026-11-19T13:30:00.000Z",
-              "sourceName": "ニューヨーク連邦準備銀行",
-              "sourceUrl": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-              "retrievedAtUtc": "2026-11-18T20:45:44.000Z",
-              "unit": "指数",
-              "consensus": null,
-              "actual": null,
-              "previous": null,
-              "revisedPrevious": null
-            }
-          ],
-          "prices": [
-            {
-              "id": "XAUUSD",
-              "label": "金現物",
-              "value": null,
-              "unit": "USD/トロイオンス",
-              "status": "unconfirmed",
-              "observedAtUtc": null,
-              "retrievedAtUtc": null,
-              "sourceName": null,
-              "sourceUrl": null
             },
             {
               "id": "USDJPY",
